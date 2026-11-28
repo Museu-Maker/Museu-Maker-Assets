@@ -3,6 +3,28 @@ import json
 import subprocess
 
 
+def has_text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def has_techniques(metadata):
+    techniques = metadata.get("techniques")
+
+    if isinstance(techniques, list):
+        return any(has_text(technique) for technique in techniques)
+
+    return has_text(metadata.get("technique"))
+
+
+def has_audio_description(metadata, item_path):
+    filename = metadata.get("audioDescriptionFile")
+
+    return (
+        has_text(filename) and
+        os.path.isfile(os.path.join(item_path, filename))
+    )
+
+
 def generate_index(base_folder):
 
     if not os.path.exists(base_folder):
@@ -54,6 +76,15 @@ def generate_index(base_folder):
                     "title": metadata.get(
                         "title",
                         "Sem título"
+                    ),
+                    "hasInformation": (
+                        has_text(metadata.get("author")) and
+                        has_text(metadata.get("description")) and
+                        has_techniques(metadata)
+                    ),
+                    "hasAudioDescription": has_audio_description(
+                        metadata,
+                        item_path
                     )
                 })
 
