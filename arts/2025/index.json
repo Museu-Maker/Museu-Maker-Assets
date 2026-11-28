@@ -2,87 +2,83 @@
   "year": 2025,
   "items": [
     {
-      "id": "art_023",
-      "title": "A Resistência"
+      "id": "art_013",
+      "title": "A Natureza no Centro"
     },
     {
-      "id": "art_064",
-      "title": "A Natureza Escuta"
-    },
-    {
-      "id": "art_047",
-      "title": "A Morte de Gaia"
-    },
-    {
-      "id": "art_056",
-      "title": "A Luz do Mundo"
-    },
-    {
-      "id": "art_017",
-      "title": null
-    },
-    {
-      "id": "art_027",
-      "title": "O Que Há em Mim"
-    },
-    {
-      "id": "art_022",
-      "title": "Vestida de Mar"
-    },
-    {
-      "id": "art_029",
-      "title": null
-    },
-    {
-      "id": "art_031",
-      "title": null
+      "id": "art_065",
+      "title": "Yasmin"
     },
     {
       "id": "art_050",
       "title": "Lixo Aquariano"
     },
     {
-      "id": "art_035",
+      "id": "art_066",
+      "title": "Olho Vivo"
+    },
+    {
+      "id": "art_018",
       "title": null
     },
     {
-      "id": "art_043",
-      "title": "Wall-E"
+      "id": "art_011",
+      "title": "Grito Silencioso"
     },
     {
-      "id": "art_060",
-      "title": "Mundo Redentor"
-    },
-    {
-      "id": "art_003",
-      "title": "Esperança"
-    },
-    {
-      "id": "art_020",
-      "title": "Mar de Plástico"
+      "id": "art_059",
+      "title": "Raízes da Alienação"
     },
     {
       "id": "art_045",
       "title": "Entre Circuitos e Raízes"
     },
     {
-      "id": "art_048",
-      "title": "Círculo das Águas"
+      "id": "art_062",
+      "title": "Simbiose"
     },
     {
-      "id": "art_052",
-      "title": "Há Natureza Entre Nós"
+      "id": "art_012",
+      "title": "Esboço de um Futuro"
     },
     {
-      "id": "art_055",
-      "title": "Bota da Vida"
+      "id": "art_010",
+      "title": null
     },
     {
-      "id": "art_063",
-      "title": "Árvore da Vida"
+      "id": "art_067",
+      "title": "Eyes of the Sea"
+    },
+    {
+      "id": "art_042",
+      "title": "Carpelo (Carpile)"
     },
     {
       "id": "art_026",
+      "title": null
+    },
+    {
+      "id": "art_060",
+      "title": "Mundo Redentor"
+    },
+    {
+      "id": "art_061",
+      "title": "Pulmão Verde"
+    },
+    {
+      "id": "art_043",
+      "title": "Wall-E"
+    },
+    {
+      "id": "art_046",
+      "title": "Coração da Floresta"
+    },
+    {
+      "id": "art_056",
+      "title": "A Luz do Mundo"
+    },
+    {
+      "id": "art_033",
       "title": null
     },
     {
@@ -90,52 +86,128 @@
       "title": "Natureza Morta"
     },
     {
-      "id": "art_011",
-      "title": "Grito Silencioso"
-    },
-    {
-      "id": "art_032",
+      "id": "art_031",
       "title": null
-    },
-    {
-      "id": "art_015",
-      "title": "A Última Esperança"
-    },
-    {
-      "id": "art_025",
-      "title": "Mãe Natureza"
-    },
-    {
-      "id": "art_057",
-      "title": "Atualize sua Revolta"
-    },
-    {
-      "id": "art_058",
-      "title": "Reinício Verde"
-    },
-    {
-      "id": "art_008",
-      "title": "Renascendo da Natureza"
-    },
-    {
-      "id": "art_004",
-      "title": null
-    },
-    {
-      "id": "art_024",
-      "title": "Recicle a Vida"
     },
     {
       "id": "art_051",
       "title": "A Morte da Vida"
     },
     {
-      "id": "art_046",
-      "title": "Coração da Floresta"
+      "id": "art_036",
+      "title": "Paradisus Personatus"
+    },
+    {
+      "id": "art_032",
+      "title": null
+    },
+    {
+      "id": "art_047",
+      "title": "A Morte de Gaia"
+    },
+    {
+      "id": "art_058",
+      "title": "Reinício Verde"
+    },
+    {
+      "id": "art_063",
+      "title": "Árvore da Vida"
+    },
+    {
+      "id": "art_048",
+      "title": "Círculo das Águas"
+    },
+    {
+      "id": "art_001",
+      "title": ""
+    },
+    {
+      "id": "art_005",
+      "title": null
+    },
+    {
+      "id": "art_008",
+      "title": "Renascendo da Natureza"
+    },
+    {
+      "id": "art_024",
+      "title": "Recicle a Vida"
+    },
+    {
+      "id": "art_016",
+      "title": "Cosmomundo"
+    },
+    {
+      "id": "art_020",
+      "title": "Mar de Plástico"
+    },
+    {
+      "id": "art_007",
+      "title": null
+    },
+    {
+      "id": "art_006",
+      "title": "Passaredo"
+    },
+    {
+      "id": "art_015",
+      "title": "A Última Esperança"
+    },
+    {
+      "id": "art_029",
+      "title": null
+    },
+    {
+      "id": "art_004",
+      "title": null
+    },
+    {
+      "id": "art_003",
+      "title": "Esperança"
+    },
+    {
+      "id": "art_023",
+      "title": "A Resistência"
+    },
+    {
+      "id": "art_057",
+      "title": "Atualize sua Revolta"
+    },
+    {
+      "id": "art_055",
+      "title": "Bota da Vida"
+    },
+    {
+      "id": "art_044",
+      "title": "Luz e Sombra"
+    },
+    {
+      "id": "art_053",
+      "title": "Só mais uma (não) faz diferença"
     },
     {
       "id": "art_034",
       "title": "Jardins Sobre Feridas"
+    },
+    {
+      "id": "art_022",
+      "title": "Vestida de Mar"
+    },
+    {
+      "id": "art_052",
+      "title": "Há Natureza Entre Nós"
+    },
+    {
+      "id": "art_054",
+      "title": "Mundo Perfeito"
+    },
+    {
+      "id": "art_021",
+      "title": "Por Trás da Paz"
+    },
+    {
+      "id": "art_025",
+      "title": "Mãe Natureza"
     },
     {
       "id": "art_014",
@@ -146,100 +218,28 @@
       "title": "Transcendência da Natureza"
     },
     {
-      "id": "art_007",
-      "title": null
-    },
-    {
-      "id": "art_033",
-      "title": null
-    },
-    {
-      "id": "art_005",
-      "title": null
-    },
-    {
-      "id": "art_001",
-      "title": ""
-    },
-    {
-      "id": "art_042",
-      "title": "Carpelo (Carpile)"
-    },
-    {
-      "id": "art_036",
-      "title": "Paradisus Personatus"
-    },
-    {
-      "id": "art_013",
-      "title": "A Natureza no Centro"
-    },
-    {
-      "id": "art_065",
-      "title": "Yasmin"
-    },
-    {
-      "id": "art_010",
-      "title": null
-    },
-    {
-      "id": "art_059",
-      "title": "Raízes da Alienação"
-    },
-    {
-      "id": "art_002",
-      "title": "O Último Suspiro Verde"
-    },
-    {
-      "id": "art_054",
-      "title": "Mundo Perfeito"
-    },
-    {
-      "id": "art_062",
-      "title": "Simbiose"
-    },
-    {
-      "id": "art_044",
-      "title": "Luz e Sombra"
-    },
-    {
-      "id": "art_012",
-      "title": "Esboço de um Futuro"
+      "id": "art_064",
+      "title": "A Natureza Escuta"
     },
     {
       "id": "art_009",
       "title": null
     },
     {
-      "id": "art_018",
+      "id": "art_002",
+      "title": "O Último Suspiro Verde"
+    },
+    {
+      "id": "art_017",
       "title": null
     },
     {
-      "id": "art_066",
-      "title": "Olho Vivo"
+      "id": "art_035",
+      "title": null
     },
     {
-      "id": "art_067",
-      "title": "Eyes of the Sea"
-    },
-    {
-      "id": "art_006",
-      "title": "Passaredo"
-    },
-    {
-      "id": "art_016",
-      "title": "Cosmomundo"
-    },
-    {
-      "id": "art_021",
-      "title": "Por Trás da Paz"
-    },
-    {
-      "id": "art_053",
-      "title": "Só mais uma (não) faz diferença"
-    },
-    {
-      "id": "art_061",
-      "title": "Pulmão Verde"
+      "id": "art_027",
+      "title": "O Que Há em Mim"
     }
   ]
 }
