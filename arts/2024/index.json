@@ -2,312 +2,466 @@
   "year": 2024,
   "items": [
     {
-      "id": "art_013",
-      "title": "Catfish"
-    },
-    {
-      "id": "art_065",
-      "title": "Próxima Geração"
-    },
-    {
-      "id": "art_070",
-      "title": "Inserir"
-    },
-    {
-      "id": "art_050",
-      "title": "Conexões Perdidas"
-    },
-    {
-      "id": "art_066",
-      "title": "Caminhos Cruzados"
-    },
-    {
-      "id": "art_018",
-      "title": "Você Parece Solitário"
-    },
-    {
-      "id": "art_078",
-      "title": "Incerteza"
-    },
-    {
-      "id": "art_045",
-      "title": "Monalisa Selfie"
-    },
-    {
-      "id": "art_062",
-      "title": "Através da Tela"
-    },
-    {
-      "id": "art_012",
-      "title": "Os Dois Lados Da Infância"
-    },
-    {
-      "id": "art_010",
-      "title": "Mal que te Consome"
-    },
-    {
-      "id": "art_067",
-      "title": "MONALISA SELFIE"
-    },
-    {
-      "id": "art_026",
-      "title": "O Medo"
-    },
-    {
-      "id": "art_104",
-      "title": "Mundo Perfeito"
-    },
-    {
-      "id": "art_060",
-      "title": "(Procurar)"
-    },
-    {
-      "id": "art_061",
-      "title": "O BOOM"
-    },
-    {
-      "id": "art_046",
-      "title": "Através das Telas"
-    },
-    {
-      "id": "art_096",
-      "title": "A Noite Poluída"
-    },
-    {
-      "id": "art_056",
-      "title": "A Dama de Telas"
-    },
-    {
-      "id": "art_100",
-      "title": "Vícios Tecnológicos"
-    },
-    {
-      "id": "art_073",
-      "title": "OUTRA VIDA"
-    },
-    {
-      "id": "art_019",
-      "title": "Girassol"
-    },
-    {
-      "id": "art_101",
-      "title": "A Arte do Corpo Humano"
-    },
-    {
-      "id": "art_088",
-      "title": "TechnoVivência"
-    },
-    {
       "id": "art_051",
-      "title": "BLACK HOLE"
-    },
-    {
-      "id": "art_085",
-      "title": "Ser Impensante"
-    },
-    {
-      "id": "art_032",
-      "title": "AbapoNET"
-    },
-    {
-      "id": "art_103",
-      "title": "Rede Social"
-    },
-    {
-      "id": "art_047",
-      "title": "Sem Liberdade"
-    },
-    {
-      "id": "art_074",
-      "title": "(Procurar)"
-    },
-    {
-      "id": "art_058",
-      "title": "Rede Social"
-    },
-    {
-      "id": "art_071",
-      "title": "A ARTE DO CORPO HUMANO"
-    },
-    {
-      "id": "art_063",
-      "title": null
-    },
-    {
-      "id": "art_068",
-      "title": "(Procurar)"
-    },
-    {
-      "id": "art_089",
-      "title": "A Distração Causada Pela Tecnologia no Trabalho"
-    },
-    {
-      "id": "art_079",
-      "title": "O Tocar da Fita"
-    },
-    {
-      "id": "art_069",
-      "title": "Android"
-    },
-    {
-      "id": "art_048",
-      "title": null
-    },
-    {
-      "id": "art_087",
-      "title": "Seus Males"
-    },
-    {
-      "id": "art_093",
-      "title": "(Procurar)"
-    },
-    {
-      "id": "art_001",
-      "title": "Insomnie Web"
-    },
-    {
-      "id": "art_005",
-      "title": "Através Da Tela"
+      "title": "BLACK HOLE",
+      "hasInformation": true,
+      "hasAudioDescription": false
     },
     {
       "id": "art_008",
-      "title": "Wall-E Nos Dias Futuros"
+      "title": "Wall-E Nos Dias Futuros",
+      "hasInformation": true,
+      "hasAudioDescription": false
     },
     {
-      "id": "art_080",
-      "title": "O Vitoso Chip Danificado"
+      "id": "art_065",
+      "title": "Próxima Geração",
+      "hasInformation": true,
+      "hasAudioDescription": false
     },
     {
-      "id": "art_024",
-      "title": "Quem Usa?"
+      "id": "art_088",
+      "title": "TechnoVivência",
+      "hasInformation": true,
+      "hasAudioDescription": false
     },
     {
-      "id": "art_016",
-      "title": "O Muro"
-    },
-    {
-      "id": "art_076",
-      "title": "Inteligência Artificial NÃO é Arte"
-    },
-    {
-      "id": "art_020",
-      "title": "Sonhos Flutuantes"
-    },
-    {
-      "id": "art_007",
-      "title": "Coraline E O Universo Da Tecnologia"
-    },
-    {
-      "id": "art_006",
-      "title": "Alienação Viral"
-    },
-    {
-      "id": "art_015",
-      "title": "Olhos Sem Rosto"
-    },
-    {
-      "id": "art_029",
-      "title": "Caminho Do Futuro"
-    },
-    {
-      "id": "art_004",
-      "title": "Juventude Moderna"
-    },
-    {
-      "id": "art_003",
-      "title": "A Menina Que Não Sabia Mais Brincar"
-    },
-    {
-      "id": "art_023",
-      "title": "Internet Está em Todo Lugar"
-    },
-    {
-      "id": "art_057",
-      "title": "Vícios Tecnológicos"
-    },
-    {
-      "id": "art_055",
-      "title": "MÚSICA ENTRE GERAÇÕES"
-    },
-    {
-      "id": "art_095",
-      "title": "Mundo do Celular"
-    },
-    {
-      "id": "art_090",
-      "title": "Caos Assistido"
-    },
-    {
-      "id": "art_044",
-      "title": "O Poruabá Tecnológico"
-    },
-    {
-      "id": "art_053",
-      "title": "Dualidade"
-    },
-    {
-      "id": "art_075",
-      "title": "Neo Madonna"
-    },
-    {
-      "id": "art_022",
-      "title": "Desconectados Dos Corações"
-    },
-    {
-      "id": "art_054",
-      "title": "(Procurar)"
-    },
-    {
-      "id": "art_092",
-      "title": "Esforço Invisível"
-    },
-    {
-      "id": "art_021",
-      "title": "Conexão Perdida"
+      "id": "art_058",
+      "title": "Rede Social",
+      "hasInformation": false,
+      "hasAudioDescription": false
     },
     {
       "id": "art_102",
-      "title": "Outra Vida"
+      "title": "Outra Vida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_074",
+      "title": "(Procurar)",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_078",
+      "title": "Incerteza",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_071",
+      "title": "A ARTE DO CORPO HUMANO",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_080",
+      "title": "O Vitoso Chip Danificado",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_053",
+      "title": "Dualidade",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_055",
+      "title": "MÚSICA ENTRE GERAÇÕES",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_062",
+      "title": "Através da Tela",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_007",
+      "title": "Coraline E O Universo Da Tecnologia",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_093",
+      "title": "(Procurar)",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_060",
+      "title": "(Procurar)",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_045",
+      "title": "Monalisa Selfie",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_103",
+      "title": "Rede Social",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_054",
+      "title": "(Procurar)",
+      "hasInformation": true,
+      "hasAudioDescription": false
     },
     {
       "id": "art_025",
-      "title": "O Futuro Atrás Do Belo"
-    },
-    {
-      "id": "art_014",
-      "title": "Dublagem Viva"
-    },
-    {
-      "id": "art_049",
-      "title": "A Noite Urbana Estrelada"
-    },
-    {
-      "id": "art_064",
-      "title": "A Nova Era"
-    },
-    {
-      "id": "art_091",
-      "title": "Calm"
-    },
-    {
-      "id": "art_009",
-      "title": "Immersive Technological World"
-    },
-    {
-      "id": "art_002",
-      "title": "Nomofobia"
-    },
-    {
-      "id": "art_094",
-      "title": "Diálogo das Eras"
-    },
-    {
-      "id": "art_072",
-      "title": "Interaline"
+      "title": "O Futuro Atrás Do Belo",
+      "hasInformation": false,
+      "hasAudioDescription": false
     },
     {
       "id": "art_027",
-      "title": "A Tecnologia E O Mundo"
+      "title": "A Tecnologia E O Mundo",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_009",
+      "title": "Immersive Technological World",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_094",
+      "title": "Diálogo das Eras",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_075",
+      "title": "Neo Madonna",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_061",
+      "title": "O BOOM",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_032",
+      "title": "AbapoNET",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_101",
+      "title": "A Arte do Corpo Humano",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_049",
+      "title": "A Noite Urbana Estrelada",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_019",
+      "title": "Girassol",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_020",
+      "title": "Sonhos Flutuantes",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_073",
+      "title": "OUTRA VIDA",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_006",
+      "title": "Alienação Viral",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_090",
+      "title": "Caos Assistido",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_003",
+      "title": "A Menina Que Não Sabia Mais Brincar",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_022",
+      "title": "Desconectados Dos Corações",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_001",
+      "title": "Insomnie Web",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_024",
+      "title": "Quem Usa?",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_015",
+      "title": "Olhos Sem Rosto",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_069",
+      "title": "Android",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_046",
+      "title": "Através das Telas",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_016",
+      "title": "O Muro",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_026",
+      "title": "O Medo",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_048",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_091",
+      "title": "Calm",
+      "hasInformation": true,
+      "hasAudioDescription": true
+    },
+    {
+      "id": "art_067",
+      "title": "MONALISA SELFIE",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_104",
+      "title": "Mundo Perfeito",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_012",
+      "title": "Os Dois Lados Da Infância",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_018",
+      "title": "Você Parece Solitário",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_070",
+      "title": "Inserir",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_057",
+      "title": "Vícios Tecnológicos",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_010",
+      "title": "Mal que te Consome",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_092",
+      "title": "Esforço Invisível",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_079",
+      "title": "O Tocar da Fita",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_066",
+      "title": "Caminhos Cruzados",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_064",
+      "title": "A Nova Era",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_095",
+      "title": "Mundo do Celular",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_072",
+      "title": "Interaline",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_050",
+      "title": "Conexões Perdidas",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_047",
+      "title": "Sem Liberdade",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_005",
+      "title": "Através Da Tela",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_063",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_068",
+      "title": "(Procurar)",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_087",
+      "title": "Seus Males",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_085",
+      "title": "Ser Impensante",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_044",
+      "title": "O Poruabá Tecnológico",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_029",
+      "title": "Caminho Do Futuro",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_004",
+      "title": "Juventude Moderna",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_021",
+      "title": "Conexão Perdida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_089",
+      "title": "A Distração Causada Pela Tecnologia no Trabalho",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_096",
+      "title": "A Noite Poluída",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_100",
+      "title": "Vícios Tecnológicos",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_002",
+      "title": "Nomofobia",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_013",
+      "title": "Catfish",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_076",
+      "title": "Inteligência Artificial NÃO é Arte",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_023",
+      "title": "Internet Está em Todo Lugar",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_056",
+      "title": "A Dama de Telas",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_014",
+      "title": "Dublagem Viva",
+      "hasInformation": true,
+      "hasAudioDescription": false
     }
   ]
 }
