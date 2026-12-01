@@ -143,7 +143,7 @@
       "id": "art_088",
       "title": "TechnoVivência",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     },
     {
       "id": "art_051",
@@ -311,7 +311,7 @@
       "id": "art_029",
       "title": "Caminho Do Futuro",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     },
     {
       "id": "art_004",
@@ -419,7 +419,7 @@
       "id": "art_049",
       "title": "A Noite Urbana Estrelada",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     },
     {
       "id": "art_064",
@@ -461,7 +461,7 @@
       "id": "art_027",
       "title": "A Tecnologia E O Mundo",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     }
   ]
 }
