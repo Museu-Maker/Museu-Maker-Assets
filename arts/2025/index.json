@@ -2,14 +2,8 @@
   "year": 2025,
   "items": [
     {
-      "id": "art_051",
-      "title": "A Morte da Vida",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_008",
-      "title": "Renascendo da Natureza",
+      "id": "art_013",
+      "title": "A Natureza no Centro",
       "hasInformation": true,
       "hasAudioDescription": false
     },
@@ -20,32 +14,38 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_058",
-      "title": "Reinício Verde",
+      "id": "art_050",
+      "title": "Lixo Aquariano",
       "hasInformation": true,
       "hasAudioDescription": false
     },
     {
-      "id": "art_053",
-      "title": "Só mais uma (não) faz diferença",
+      "id": "art_066",
+      "title": "Olho Vivo",
       "hasInformation": true,
       "hasAudioDescription": false
     },
     {
-      "id": "art_055",
-      "title": "Bota da Vida",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_034",
-      "title": "Jardins Sobre Feridas",
-      "hasInformation": true,
+      "id": "art_018",
+      "title": null,
+      "hasInformation": false,
       "hasAudioDescription": false
     },
     {
       "id": "art_011",
       "title": "Grito Silencioso",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_059",
+      "title": "Raízes da Alienação",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_045",
+      "title": "Entre Circuitos e Raízes",
       "hasInformation": true,
       "hasAudioDescription": false
     },
@@ -56,19 +56,31 @@
       "hasAudioDescription": false
     },
     {
+      "id": "art_012",
+      "title": "Esboço de um Futuro",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_010",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_067",
+      "title": "Eyes of the Sea",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
       "id": "art_042",
       "title": "Carpelo (Carpile)",
       "hasInformation": true,
       "hasAudioDescription": false
     },
     {
-      "id": "art_035",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_007",
+      "id": "art_026",
       "title": null,
       "hasInformation": false,
       "hasAudioDescription": false
@@ -80,212 +92,8 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_045",
-      "title": "Entre Circuitos e Raízes",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_059",
-      "title": "Raízes da Alienação",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_054",
-      "title": "Mundo Perfeito",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_025",
-      "title": "Mãe Natureza",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_027",
-      "title": "O Que Há em Mim",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_009",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
       "id": "art_061",
       "title": "Pulmão Verde",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_032",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_049",
-      "title": "Transcendência da Natureza",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_019",
-      "title": "Natureza Morta",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_020",
-      "title": "Mar de Plástico",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_006",
-      "title": "Passaredo",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_003",
-      "title": "Esperança",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_022",
-      "title": "Vestida de Mar",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_001",
-      "title": "",
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_024",
-      "title": "Recicle a Vida",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_052",
-      "title": "Há Natureza Entre Nós",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_015",
-      "title": "A Última Esperança",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_033",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_046",
-      "title": "Coração da Floresta",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_016",
-      "title": "Cosmomundo",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_026",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_048",
-      "title": "Círculo das Águas",
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_067",
-      "title": "Eyes of the Sea",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_012",
-      "title": "Esboço de um Futuro",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_018",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_057",
-      "title": "Atualize sua Revolta",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_010",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_036",
-      "title": "Paradisus Personatus",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_066",
-      "title": "Olho Vivo",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_064",
-      "title": "A Natureza Escuta",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_050",
-      "title": "Lixo Aquariano",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_047",
-      "title": "A Morte de Gaia",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_005",
-      "title": null,
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_063",
-      "title": "Árvore da Vida",
       "hasInformation": true,
       "hasAudioDescription": false
     },
@@ -296,8 +104,128 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_044",
-      "title": "Luz e Sombra",
+      "id": "art_046",
+      "title": "Coração da Floresta",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_056",
+      "title": "A Luz do Mundo",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_033",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_019",
+      "title": "Natureza Morta",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_031",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_051",
+      "title": "A Morte da Vida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_036",
+      "title": "Paradisus Personatus",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_032",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_047",
+      "title": "A Morte de Gaia",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_058",
+      "title": "Reinício Verde",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_063",
+      "title": "Árvore da Vida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_048",
+      "title": "Círculo das Águas",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_001",
+      "title": "",
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_005",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_008",
+      "title": "Renascendo da Natureza",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_024",
+      "title": "Recicle a Vida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_016",
+      "title": "Cosmomundo",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_020",
+      "title": "Mar de Plástico",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_007",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_006",
+      "title": "Passaredo",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_015",
+      "title": "A Última Esperança",
       "hasInformation": true,
       "hasAudioDescription": false
     },
@@ -314,20 +242,8 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_021",
-      "title": "Por Trás da Paz",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_002",
-      "title": "O Último Suspiro Verde",
-      "hasInformation": true,
-      "hasAudioDescription": false
-    },
-    {
-      "id": "art_013",
-      "title": "A Natureza no Centro",
+      "id": "art_003",
+      "title": "Esperança",
       "hasInformation": true,
       "hasAudioDescription": false
     },
@@ -338,15 +254,63 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_056",
-      "title": "A Luz do Mundo",
+      "id": "art_057",
+      "title": "Atualize sua Revolta",
       "hasInformation": true,
       "hasAudioDescription": false
     },
     {
-      "id": "art_031",
-      "title": null,
-      "hasInformation": false,
+      "id": "art_055",
+      "title": "Bota da Vida",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_044",
+      "title": "Luz e Sombra",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_053",
+      "title": "Só mais uma (não) faz diferença",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_034",
+      "title": "Jardins Sobre Feridas",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_022",
+      "title": "Vestida de Mar",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_052",
+      "title": "Há Natureza Entre Nós",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_054",
+      "title": "Mundo Perfeito",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_021",
+      "title": "Por Trás da Paz",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_025",
+      "title": "Mãe Natureza",
+      "hasInformation": true,
       "hasAudioDescription": false
     },
     {
@@ -356,9 +320,45 @@
       "hasAudioDescription": false
     },
     {
+      "id": "art_049",
+      "title": "Transcendência da Natureza",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_064",
+      "title": "A Natureza Escuta",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_009",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_002",
+      "title": "O Último Suspiro Verde",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    },
+    {
       "id": "art_017",
       "title": null,
       "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_035",
+      "title": null,
+      "hasInformation": false,
+      "hasAudioDescription": false
+    },
+    {
+      "id": "art_027",
+      "title": "O Que Há em Mim",
+      "hasInformation": true,
       "hasAudioDescription": false
     }
   ]
