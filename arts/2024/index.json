@@ -77,7 +77,7 @@
       "id": "art_026",
       "title": "O Medo",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     },
     {
       "id": "art_104",
@@ -455,7 +455,7 @@
       "id": "art_072",
       "title": "Interaline",
       "hasInformation": true,
-      "hasAudioDescription": false
+      "hasAudioDescription": true
     },
     {
       "id": "art_027",
