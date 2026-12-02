@@ -1,9 +1,11 @@
 {
   "id": "art_001",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "O Tempo Voa",
+  "description": "A obra representa o momento em que você percebe que cresceu, representado pela menina olhando para ela mesma, crescida. Sem entender o que está acontecendo, a menina segura o tempo, sem querer sair daquele lugar que lhe traz conforto.",
+  "author": "Heloísa Esteves",
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
