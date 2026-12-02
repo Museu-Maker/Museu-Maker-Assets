@@ -1,9 +1,11 @@
 {
   "id": "art_011",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
+  "title": "O Tempo não Espera",
+  "description": "Inspirado na música \"Tempo Perdido\", a obra representa o que cada um tem, o seu próprio tempo, mas que ele passa muito rápido durante esse período da vida. Ao mesmo tempo em que somos jovens demais, vivemos pressionados, presos entre as lembranças do passado e as preocupações com o futuro.",
   "author": ".",
-  "techniques": [],
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
