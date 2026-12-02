@@ -1,9 +1,11 @@
 {
   "id": "art_010",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "O Sonho da Realidade",
+  "description": "O desenho representa a passagem da infância para a vida adulta. A parte colorida mostra a infância como uma fase de alegria, liberdade e imaginação, enquanto a parte cinza representa a vida adulta, com responsabilidades, trabalho e desafios.",
+  "author": "Caio Eduardo Novaes e Eduardo Nunes",
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
