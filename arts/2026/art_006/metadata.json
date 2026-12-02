@@ -1,9 +1,11 @@
 {
   "id": "art_006",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "Memórias",
+  "description": "A obra evidencia uma parte marcante do processo de crescimento: a rua. Nela, acontecem diversas memórias que ficam guardadas em nossos corações, como: brincar na rua, as vizinhas fofoqueiras e as conversas, uma hora leves, outras profundas.",
+  "author": "Lívia Medeiros e Maitê Justo",
+  "techniques": [
+    "Pintura"
+  ],
   "audioDescriptionFile": null
 }
