@@ -14,12 +14,6 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_041",
-      "title": "Sem Título",
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
       "id": "art_011",
       "title": "Sem Título",
       "hasInformation": false,
@@ -170,12 +164,6 @@
       "hasAudioDescription": false
     },
     {
-      "id": "art_015",
-      "title": "Sem Título",
-      "hasInformation": false,
-      "hasAudioDescription": false
-    },
-    {
       "id": "art_029",
       "title": "Sem Título",
       "hasInformation": false,
@@ -195,8 +183,8 @@
     },
     {
       "id": "art_023",
-      "title": "Sem Título",
-      "hasInformation": false,
+      "title": "Mundo das Ideias",
+      "hasInformation": true,
       "hasAudioDescription": false
     },
     {
