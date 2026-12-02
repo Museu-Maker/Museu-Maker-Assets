@@ -1,9 +1,12 @@
 {
   "id": "art_027",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "Quarto Sujo",
+  "description": "O cenário representa o transtorno depressivo de forma abstrata e psicodélica. O personagem está em meio a águas escuras como se estivesse se afundando cada vez mais nesse sentimento e os elementos de insetos é a representação da sujeira, já que muitas vezes, quando alguém se encontra em um estado depressivo, não consegue realizar práticas básicas como a higiene pessoal. ",
+  "author": "Ana Beatriz Santos e Ana Julia Gradim",
+  "techniques": [
+    "Escultura",
+    "Pintura"
+  ],
   "audioDescriptionFile": null
 }
