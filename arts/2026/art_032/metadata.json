@@ -1,9 +1,11 @@
 {
   "id": "art_032",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "Em Construção",
+  "description": "Um retrato vibrante e colorido sobre a adolescência como a trajetória em busca da própria identidade. A jovem retratada é cercada de elementos de arte e transformação, com uma postura confiante, assumindo a sua própria autenticidade e se expressando através de várias das inúmeras formas de arte.",
+  "author": "Maria Yasmin",
+  "techniques": [
+    "Pintura"
+  ],
   "audioDescriptionFile": null
 }
