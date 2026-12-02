@@ -1,4 +1,11 @@
 {
   "year": 2026,
-  "items": []
+  "items": [
+    {
+      "id": "art_001",
+      "title": "INSERIR",
+      "hasInformation": true,
+      "hasAudioDescription": false
+    }
+  ]
 }
