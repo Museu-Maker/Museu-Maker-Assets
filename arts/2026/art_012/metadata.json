@@ -1,9 +1,11 @@
 {
   "id": "art_012",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "CRESCER É MUDAR",
+  "description": "Essa obra representa a adolescência como uma fase de transformação. Ao longo dessa fase, deixamos para trás gostos, costumes de infância e começamos a descobrir novas manias , interesses e responsabilidades. Não é só o corpo que muda mas também a forma de pensar, agir, sentir, se vestir.",
+  "author": "Ana Beatriz N",
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
