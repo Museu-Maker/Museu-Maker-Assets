@@ -153,8 +153,8 @@
     },
     {
       "id": "art_007",
-      "title": "Sem Título",
-      "hasInformation": false,
+      "title": "A Fria Comparação",
+      "hasInformation": true,
       "hasAudioDescription": false
     },
     {
@@ -213,14 +213,14 @@
     },
     {
       "id": "art_025",
-      "title": "Sem Título",
+      "title": "Metamorfose Ambulante",
       "hasInformation": false,
       "hasAudioDescription": false
     },
     {
       "id": "art_014",
-      "title": "Sem Título",
-      "hasInformation": false,
+      "title": "Entre Passos e Escolhas",
+      "hasInformation": true,
       "hasAudioDescription": false
     },
     {
