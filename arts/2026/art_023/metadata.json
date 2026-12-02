@@ -1,9 +1,11 @@
 {
   "id": "art_023",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "Mundo das Ideias",
+  "description": "Uma adolescente se olhando no espelho, mas o reflexo mostra uma versão distorcida de si. Enquanto sua aparência real é comum e saudável, o espelho exagera imperfeições e inseguranças.",
+  "author": "Giovanna Barbosa, Giovana Martins e Julia da Silva",
+  "techniques": [
+    "Pintura"
+  ],
   "audioDescriptionFile": null
 }
