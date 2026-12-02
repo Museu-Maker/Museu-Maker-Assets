@@ -1,9 +1,11 @@
 {
   "id": "art_020",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "Reflita a Nostalgia",
+  "description": "A obra fala sobre a nostalgia de lembrar da infância e de como é a mudança para uma vida mais séria e agitada. O uso do preto e branco para a versão adulta serve exatamente para simbolizar essa mudança. Trata sobre saudade e da busca pela versão mais jovem de si, mesmo quando a vida gradualmente se distancia dela.",
+  "author": "Valentina Sales e Luísa Bravo",
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
