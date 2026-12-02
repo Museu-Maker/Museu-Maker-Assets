@@ -1,9 +1,11 @@
 {
   "id": "art_007",
   "year": 2026,
-  "title": "Sem Título",
-  "description": ".",
-  "author": ".",
-  "techniques": [],
+  "title": "A Fria Comparação",
+  "description": "A obra representa a comparação que comumente surge na adolescência, por meio da necessidade de se encaixar em padrões ou pela repetição de aparências perfeitas em redes sociais. A personagem que se observa no espelho é feita por tons frios, mas tenta se adequar a inspirações de tons quentes, não estando satisfeita pois aquilo não pertence à ela. Isso é mostrado pela roupa e maquiagem que ela tenta usar. Tudo isso entra em constraste com suas fotos antigas coladas no espelho, quando em sua infância ela não se preocupava em se encaixar em outro mundo, sendo as imagens da menininha sorrindo e do ursinho de brinquedo tomadas por cores frias. De qualquer forma, ela ainda estará rodeada pela sua essência natural, mesmo que não aceite.",
+  "author": "Maria Luiza F. Beck",
+  "techniques": [
+    "Desenho"
+  ],
   "audioDescriptionFile": null
 }
